@@ -17,6 +17,7 @@
   "homepage": "https://github.com/aliHassanaliofficial/aurivea#readme",
   "description": "",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^5.1.0",
     "nodemon": "^3.1.10",
     "path": "^0.12.7",
